@@ -1,0 +1,26 @@
+Budget has become an important component in the support, and is taking much of the team's time during each quarter.
+In your time in the team, you'll hear meetings, talks, and maybe you'll need to help other supporters with requests - meaning, it's important!!
+You may use the team's help and ask questions.
+
+1. Understand what is stored in each table, and what's their use:
+u_budget
+u_budget_<SERVICE>
+u_<SERVICE>
+u_cmdb_ci_budget
+u_budget_service_mapping
+u_budget_per_service
+u_budget_transaction
+u_budget_log
+
+2. Understand the Budget toolbox fix script and how to use it.
+3. Understand the Auto Provisioning flow.
+4. Understand the difference between idfcts_budget and idfcts_budget_validation - when should we put functions in each of the script includes?
+
+Read the following Internal knowledges:
+1. KB0015929 - Budget toolbox
+2. KB0016205 - the portal <--> snow connection in budget
+3. KB0016174 - The idfcts_budget script include
+4. KB00160184 - The budget logging system
+5. KB0016184 - Add new resource to budget
+6. KB0016176 - Add new cluster to budget
+7. KB0015460 - Create a new CMDB service in servicenow
