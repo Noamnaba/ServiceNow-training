@@ -1,0 +1,8 @@
+When doing tasks in React, you'll need to write in typescript.
+You may use typescript's documentation if you need, it's very good.
+
+Go to https://typescript-exercises.github.io/ and complete 10 exercises. 
+
+Explain the following:
+1. interface vs type
+2. name a few type utilities (like Union<> for example)

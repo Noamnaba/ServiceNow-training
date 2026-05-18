@@ -12,7 +12,7 @@ In https://react.dev/learn# read about:
 8. Sharing data between components
 
 You may use any tutorial you wish.
-Make sure you understande:
+Make sure you understand:
 1. Why do we need useState, and when should we use it?
 2. What is useEffect?
 3. Explain async functions.
