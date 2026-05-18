@@ -1,0 +1,19 @@
+In out team, you can say the Servicenow is considered out Backend, and the react is our front - So knowing the basic concepts is important.
+
+In https://react.dev/learn# read about:
+
+1. Creating and nesting components
+2. Read about adding styles
+3. Read about displaying data
+4. Read about Conditional rendering
+5. Read about Rendering lists 
+6. Responding to events 
+7. Updating the screen
+8. Sharing data between components
+
+You may use any tutorial you wish.
+Make sure you understande:
+1. Why do we need useState, and when should we use it?
+2. What is useEffect?
+3. Explain async functions.
+4. How do you use routing in react?
